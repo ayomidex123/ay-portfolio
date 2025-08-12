@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+</head>
+<body style="background-color: blue;">
+ <h1>Contact Us</h1>
+    <form action="submit_form.php" method="post">
+        
+        <!-- Text Inputs -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- Dropdown -->
+        <label for="inquiry">Inquiry Type:</label>
+        <select id="inquiry" name="inquiry">
+            <option value="general">General Inquiry</option>
+            <option value="support">Support</option>
+            <option value="feedback">Feedback</option>
+        </select><br><br>
+
+        <!-- Radio Buttons -->
+        <p>Urgency Level:</p>
+        <input type="radio" id="low" name="urgency" value="low" checked>
+        <label for="low">Low</label>
+        <input type="radio" id="medium" name="urgency" value="medium">
+        <label for="medium">Medium</label>
+        <input type="radio" id="high" name="urgency" value="high">
+        <label for="high">High</label><br><br>
+
+        <!-- Textarea -->
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="30" required></textarea><br><br>
+
+        <!-- Hidden Input -->
+        <input type="hidden" name="antiSpam" value="12345">
+
+        <!-- Submit Button -->
+        <button type="submit">Send Message</button>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header, nav, main, section, footer {
+      padding: 20px;
+    }
+    header {
+      background-color: #333;
+      color: #fff;
+    }
+    nav a {
+      color: #fff;
+      margin-right: 15px;
+      text-decoration: none;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background-color: #f4f4f4;
+    }
+    .hero h1 {
+      font-size: 2.5em;
+    }
+    .hero button {
+      padding: 10px 20px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    .skills progress {
+      width: 100%;
+      height: 20px;
+    }
+    blockquote {
+      font-style: italic;
+      border-left: 4px solid #ccc;
+      padding-left: 10px;
+      margin: 20px 0;
+    }
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="about.html">about</a>
+      <a href="contact.html">contact</a>
+      <a href="project.html">project</a>
+      <a href="blog/post1.html">Blog</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>AYOMIDE OLUKOYA</h1>
+      <p>Web Developer | Designer | Coder</p>
+      <button onclick="window.location='contact.html'">Contact Me</button>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>HTML</p>
+      <progress value="90" max="100"></progress>
+      <p>CSS</p>
+      <progress value="80" max="100"></progress>
+      <p>JavaScript</p>
+      <progress value="75" max="100"></progress>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+      <h2>Testimonials</h2>
+      <blockquote>
+        "Working with AYOMIDE was a fantastic experience. Highly professional and delivers on time!"
+        <cite> - Happy Client</cite>
+      </blockquote>
+      <blockquote>
+        "Their creativity and coding skills helped us build an amazing website. Highly recommended."
+        <cite> - Satisfied Customer</cite>
+      </blockquote>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog">
+      <h2>Latest Blog Posts</h2>
+      <ul>
+        <li><a href="blog/post1.html">How I Built My Portfolio Website</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 AYOMIDE. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
